@@ -1,0 +1,360 @@
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* style common font for every pages */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* header */
+.header {
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+}
+
+/* navbar */
+nav {
+    background-color: #444;
+    padding: 10px;
+}
+
+ul.list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+li.content {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+li.content.now a {
+    font-weight: bold;
+}
+
+a.btn {
+    background-color: #008cba;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+a.btn:hover {
+    background-color: #005f6a;
+}
+
+a.btn:active {
+    background-color: #004049;
+}
+
+/* responsive styling */
+@media (max-width: 768px) {
+    ul.list {
+        text-align: left;
+    }
+
+    li.content {
+        display: block;
+        margin: 10px 0;
+    }
+
+    nav {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    a.btn {
+        padding: 15px;
+        font-size: 16px;
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+
+    ul.list {
+        text-align: center;
+    }
+
+    li.content {
+        margin: 5px 0;
+    }
+}
+
+/* index styles */
+.form {
+    max-width: 800px;
+    max-height: 2000px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    min-height: 600px;
+}
+
+.me {
+    width: 250px;
+    height: 250px;
+    margin: 20px auto;
+    padding: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.me img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    border: 4px solid #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+}
+
+.row {
+    margin-bottom: 10px;
+}
+
+.name {
+    font-weight: bold;
+    text-align: center;
+}
+
+.infor-name {
+    margin-left: 10px;
+    text-align: center;
+}
+
+.mail {
+    color: blue;
+}
+
+.desc {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #baafaf;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.para {
+    font-style: italic;
+    color: #0c262a;
+}
+
+
+
+
+/*Post Job / Search JOb Form*/
+.form h1 {
+    text-align: center;
+}
+
+.row-postjob {
+    display: flex;
+    flex-direction: column;
+}
+
+.row-postjob input {
+    border: 2px solid #f0f0f0;
+    border-radius: 4px;
+    display: block;
+    font-size: 12px;
+    padding: 10px;
+    width: 100%;
+}
+
+.row-postjob textarea {
+    border: 2px solid #f0f0f0;
+    border-radius: 4px;
+    display: block;
+    font-size: 12px;
+    padding: 10px;
+    width: 100%;
+}
+
+.button-post {
+    text-align: center;
+}
+
+.button-post button {
+    padding: 10px;
+    margin-top: 10px;
+    width: 20%;
+    color: white;
+    background-color: #333;
+    border: none;
+    border-radius: 40px;
+    text-align: center;
+    font-size: large;
+}
+
+.return-button {
+    margin-top: 30px;
+}
+
+.font {
+    font-weight: bold;
+}
+
+.radio-postjob {
+    margin-top: 10px;
+}
+
+/* Search Results Table Styling */
+.results {
+    margin: 40px auto 80px auto;
+    max-width: 1100px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.10);
+    padding: 24px 18px 18px 18px;
+}
+
+.results table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    background: #fff;
+}
+
+.results th,
+.results td {
+    padding: 12px 10px;
+    text-align: left;
+}
+
+.results th {
+    background-color: #008cba;
+    color: #fff;
+    font-weight: bold;
+    border-bottom: 2px solid #005f6a;
+}
+
+.results tr:nth-child(even) {
+    background-color: #f4f8fb;
+}
+
+.results tr:hover {
+    background-color: #e0f3fa;
+    transition: background 0.2s;
+}
+
+.highlighted-word {
+    background: #ffe066;
+    color: #222;
+    border-radius: 3px;
+    padding: 1px 3px;
+    font-weight: bold;
+}
+
+/* Responsive for table */
+@media (max-width: 900px) {
+
+    .results table,
+    .results thead,
+    .results tbody,
+    .results th,
+    .results td,
+    .results tr {
+        display: block;
+    }
+
+    .results th {
+        position: absolute;
+        left: -9999px;
+        top: -9999px;
+    }
+
+    .results td {
+        position: relative;
+        padding-left: 50%;
+        border: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    .results td:before {
+        position: absolute;
+        left: 10px;
+        top: 12px;
+        width: 45%;
+        white-space: nowrap;
+        font-weight: bold;
+        color: #008cba;
+        content: attr(data-label);
+    }
+}
+
+/* footer */
+footer {
+    background-color: #333;
+    color: white;
+    height: 5vh;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    font-size: 16px;
+    text-align: center;
+    margin: auto;
+    padding-top: 10px;
+}
+
+
+/* about */
+.about li {
+    margin-bottom: 20px;
+}
+
+.about p {
+    margin-bottom: 10px;
+}
+
+.content-box {
+    margin-bottom: 50px;
+}
+
+
+/* return link button */
+.return-link {
+    display: inline-block;
+    background-color: #008cba;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 10px 10px 0 0;
+    font-size: 15px;
+    transition: background 0.2s;
+}
+
+.button-group {
+    text-align: center;
+}
+
+.return-link:hover {
+    background-color: #005f6a;
+}
